@@ -1,7 +1,7 @@
 pipeline { agent any
 
 tools {
-    maven 'Maven'
+    maven 'Maven12'
     jdk 'JDK25'
 }
 
